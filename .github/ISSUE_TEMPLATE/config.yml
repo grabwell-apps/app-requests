@@ -9,3 +9,6 @@ contact_links:
   - name: A problem or idea for Grabwell Sidedesk
     url: https://github.com/grabwell-apps/sidedesk/issues
     about: Bugs and feature ideas for an existing app go to that app's repository.
+  - name: A problem or idea for Grabwell Sound & Display
+    url: https://github.com/grabwell-apps/sound-display/issues
+    about: Bugs and feature ideas for an existing app go to that app's repository.

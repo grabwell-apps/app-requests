@@ -36,6 +36,7 @@ Each idea gets a label, so you can see where it stands:
 |---|---|
 | [Grabwell Capture](https://github.com/grabwell-apps/screen-capture) | Screenshots copied and saved at once, text grab from anything on screen, and screen recordings in small files |
 | [Grabwell Sidedesk](https://github.com/grabwell-apps/sidedesk) | A Mac desk of an AI agent's own: it opens apps, clicks and types in a separate space while you keep working |
+| [Grabwell Sound & Display](https://github.com/grabwell-apps/sound-display) | Several speakers at once, a volume for every app, effects, and brightness and display modes for every screen, from the menu bar |
 
 **Found a problem, or have an idea for one of these apps?** Open an issue in that app's own repository (linked above).
 
