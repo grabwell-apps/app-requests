@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask for an app, or vote for one
+    url: https://github.com/grabwell-apps/app-requests/discussions/new?category=ideas
+    about: Requests and votes live in Discussions › Ideas, so everyone's votes add up in one place.
   - name: A problem or idea for Grabwell Capture
     url: https://github.com/grabwell-apps/screen-capture/issues
     about: Bugs and feature ideas for an existing app go to that app's repository.

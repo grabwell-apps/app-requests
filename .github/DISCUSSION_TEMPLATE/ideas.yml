@@ -1,12 +1,10 @@
-name: App request
-description: Ask for a Mac app you'd like us to make
 title: "App request: "
 labels: ["app request"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the idea! Please check the [open requests](https://github.com/grabwell-apps/app-requests/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc) first. If yours is there, a 👍 counts as a vote.
+        Thanks for the idea! Please look through the [ideas so far](https://github.com/grabwell-apps/app-requests/discussions/categories/ideas?discussions_q=category%3AIdeas+sort%3Atop) first. If yours is there, upvote it (▲) instead: votes decide what we look at first.
   - type: textarea
     id: job
     attributes:

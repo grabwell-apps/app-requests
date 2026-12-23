@@ -2,29 +2,32 @@
 
 Grabwell Utilities makes free Mac apps. This is where you tell us what to make next.
 
-**Ask for an app:** [open a request](https://github.com/grabwell-apps/app-requests/issues/new?template=app-request.yml).
+**Ask for an app:** [post a new idea](https://github.com/grabwell-apps/app-requests/discussions/new?category=ideas).
 It takes a minute: say what the app should do and why you'd use it.
 
-**Vote:** add a 👍 to the requests you'd like too. We look at the most-wanted ones first:
-[see requests by votes](https://github.com/grabwell-apps/app-requests/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc).
+**Vote:** upvote (▲) the ideas you'd like too. We look at the most-wanted ones first:
+[see ideas by votes](https://github.com/grabwell-apps/app-requests/discussions/categories/ideas?discussions_q=category%3AIdeas+sort%3Atop).
+
+**Talk to us:** questions go in [Q&A](https://github.com/grabwell-apps/app-requests/discussions/categories/q-a), and
+new apps are announced in [Announcements](https://github.com/grabwell-apps/app-requests/discussions/categories/announcements).
 
 ## What makes a good request
 
 - **The job, not just a name.** "Copy a screenshot and save it at the same moment" tells us more than "a screenshot app".
 - **What you use today**, if anything, and what's missing or annoying about it.
 - **An app you miss**: a Windows app you wish had a Mac version, or a paid Mac app you'd like a free one of.
-- **One app per request.** If someone has already asked for it, add your 👍 and a comment instead of a new request.
+- **One app per request.** If someone has already asked for it, upvote it and add a comment instead of a new idea.
 
 ## What happens next
 
-Each request gets a label, so you can see where it stands:
+Each idea gets a label, so you can see where it stands:
 
 | Label | Meaning |
 |---|---|
 | `app request` | New, not looked at yet |
 | `under consideration` | We're looking into it |
 | `planned` | We're going to make it |
-| `released` | It's out: the request links to it |
+| `released` | It's out: the idea links to it |
 | `not planned` | Not for us, with the reason in a comment |
 
 ## Our apps
