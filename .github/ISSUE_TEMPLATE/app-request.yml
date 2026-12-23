@@ -1,0 +1,39 @@
+name: App request
+description: Ask for a Mac app you'd like us to make
+title: "App request: "
+labels: ["app request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please check the [open requests](https://github.com/grabwell-apps/app-requests/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc) first. If yours is there, a 👍 counts as a vote.
+  - type: textarea
+    id: job
+    attributes:
+      label: What should the app do?
+      description: The job it does for you, in a few sentences.
+      placeholder: "e.g. Keep everything I copy, so I can paste something from earlier today."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would you use it?
+      description: When you'd reach for it, and how often.
+    validations:
+      required: true
+  - type: input
+    id: today
+    attributes:
+      label: What do you use today?
+      description: An app on the Mac, Windows or elsewhere that does this, if any. Optional.
+  - type: textarea
+    id: missing
+    attributes:
+      label: What's missing or annoying about it?
+      description: Price, speed, a feature it lacks, it's not on the Mac... Optional.
+  - type: textarea
+    id: musthaves
+    attributes:
+      label: Must-have features
+      description: The few things it has to do for you to use it. Optional.
