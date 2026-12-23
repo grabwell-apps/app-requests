@@ -41,7 +41,7 @@ All of them are on [grabwell-apps.github.io](https://grabwell-apps.github.io).
 | [Grabwell Text Editor](https://grabwell-apps.github.io/text-editor/) | A free text and code editor for the Mac that never loses your unsaved work. |
 | [Grabwell Clipboard](https://grabwell-apps.github.io/clipboard/) | Everything you copy, kept, searchable and private. |
 | [Grabwell Sound & Display](https://grabwell-apps.github.io/sound-display/) | Every speaker, every app and every screen of your Mac, from one place in the menu bar. |
-| [KeyCoach](https://grabwell-apps.github.io/keycoach/) | Learn to touch type on your Mac, and find out how fast you really are. |
+| [Grabwell Typing Tutor](https://grabwell-apps.github.io/typing-tutor/) | Learn to touch type on your Mac, and find out how fast you really are. |
 | [Grabwell Sidedesk](https://grabwell-apps.github.io/sidedesk/) | Give your AI agent a Mac desk of its own, and keep yours. |
 
 **Found a problem, or have an idea for one of these apps?** Open an issue in that app's own repository (each app's page links to it).
