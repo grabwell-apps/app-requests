@@ -6,9 +6,21 @@ contact_links:
   - name: A problem or idea for Grabwell Capture
     url: https://github.com/grabwell-apps/screen-capture/issues
     about: Bugs and feature ideas for an existing app go to that app's repository.
-  - name: A problem or idea for Grabwell Sidedesk
-    url: https://github.com/grabwell-apps/sidedesk/issues
+  - name: A problem or idea for Grabwell Download Manager
+    url: https://github.com/grabwell-apps/download-manager/issues
+    about: Bugs and feature ideas for an existing app go to that app's repository.
+  - name: A problem or idea for Grabwell Text Editor
+    url: https://github.com/grabwell-apps/text-editor/issues
+    about: Bugs and feature ideas for an existing app go to that app's repository.
+  - name: A problem or idea for Grabwell Clipboard
+    url: https://github.com/grabwell-apps/clipboard-manager/issues
     about: Bugs and feature ideas for an existing app go to that app's repository.
   - name: A problem or idea for Grabwell Sound & Display
     url: https://github.com/grabwell-apps/sound-display/issues
+    about: Bugs and feature ideas for an existing app go to that app's repository.
+  - name: A problem or idea for KeyCoach
+    url: https://github.com/grabwell-apps/typing-tutor/issues
+    about: Bugs and feature ideas for an existing app go to that app's repository.
+  - name: A problem or idea for Grabwell Sidedesk
+    url: https://github.com/grabwell-apps/sidedesk/issues
     about: Bugs and feature ideas for an existing app go to that app's repository.
