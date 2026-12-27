@@ -44,6 +44,7 @@ All of them are on [grabwell-apps.github.io](https://grabwell-apps.github.io).
 | [Grabwell Typing Tutor](https://grabwell-apps.github.io/typing-tutor/) | Learn to touch type on your Mac, and find out how fast you really are. |
 | [Grabwell Sidedesk](https://grabwell-apps.github.io/sidedesk/) | Give your AI agent a Mac desk of its own, and keep yours. |
 | [Grabwell Hotkeys](https://grabwell-apps.github.io/hotkeys/) | Hotkeys, key remapping and automation for your Mac, in one free app. |
+| [Grabwell Urdu Publisher](https://grabwell-apps.github.io/urdu-publisher/) | Urdu desktop publishing on the Mac, with your InPage files. |
 
 **Found a problem, or have an idea for one of these apps?** Open an issue in that app's own repository (each app's page links to it).
 
