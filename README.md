@@ -46,6 +46,7 @@ All of them are on [grabwell-apps.github.io](https://grabwell-apps.github.io).
 | [Grabwell Hotkeys](https://grabwell-apps.github.io/hotkeys/) | Hotkeys, key remapping and automation for your Mac, in one free app. |
 | [Grabwell Urdu Publisher](https://grabwell-apps.github.io/urdu-publisher/) | Urdu desktop publishing on the Mac, with your InPage files. |
 | [PowerToys for Mac](https://grabwell-apps.github.io/powertoys-for-mac/) | PowerToys for your Mac: eleven everyday tools in one free menu bar app. Not affiliated with Microsoft. |
+| [Grabwell Archiver](https://grabwell-apps.github.io/archiver/) | Open, browse, create and convert archives on your Mac, free. |
 
 **Found a problem, or have an idea for one of these apps?** Open an issue in that app's own repository (each app's page links to it).
 
