@@ -48,6 +48,7 @@ All of them are on [grabwell-apps.github.io](https://grabwell-apps.github.io).
 | [PowerToys for Mac](https://grabwell-apps.github.io/powertoys-for-mac/) | PowerToys for your Mac: eleven everyday tools in one free menu bar app. Not affiliated with Microsoft. |
 | [Grabwell Archiver](https://grabwell-apps.github.io/archiver/) | Open, browse, create and convert archives on your Mac, free. |
 | [Grabwell Bootable USB](https://grabwell-apps.github.io/bootable-usb/) | Make bootable USB drives on your Mac, free. |
+| [Grabwell PDF Toolbox](https://grabwell-apps.github.io/pdf-toolbox/) | Everything you do with PDFs, in one free Mac app. |
 
 **Found a problem, or have an idea for one of these apps?** Open an issue in that app's own repository (each app's page links to it).
 
